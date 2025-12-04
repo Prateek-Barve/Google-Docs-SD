@@ -1,0 +1,14 @@
+C:\Users\2406699\source\repos\Google Docs SD\Google Docs SD\bin\Debug\net9.0\Google Docs SD.exe
+C:\Users\2406699\source\repos\Google Docs SD\Google Docs SD\bin\Debug\net9.0\Google Docs SD.deps.json
+C:\Users\2406699\source\repos\Google Docs SD\Google Docs SD\bin\Debug\net9.0\Google Docs SD.runtimeconfig.json
+C:\Users\2406699\source\repos\Google Docs SD\Google Docs SD\bin\Debug\net9.0\Google Docs SD.dll
+C:\Users\2406699\source\repos\Google Docs SD\Google Docs SD\bin\Debug\net9.0\Google Docs SD.pdb
+C:\Users\2406699\source\repos\Google Docs SD\Google Docs SD\obj\Debug\net9.0\Google Docs SD.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\2406699\source\repos\Google Docs SD\Google Docs SD\obj\Debug\net9.0\Google Docs SD.AssemblyInfoInputs.cache
+C:\Users\2406699\source\repos\Google Docs SD\Google Docs SD\obj\Debug\net9.0\Google Docs SD.AssemblyInfo.cs
+C:\Users\2406699\source\repos\Google Docs SD\Google Docs SD\obj\Debug\net9.0\Google Docs SD.csproj.CoreCompileInputs.cache
+C:\Users\2406699\source\repos\Google Docs SD\Google Docs SD\obj\Debug\net9.0\Google Docs SD.dll
+C:\Users\2406699\source\repos\Google Docs SD\Google Docs SD\obj\Debug\net9.0\refint\Google Docs SD.dll
+C:\Users\2406699\source\repos\Google Docs SD\Google Docs SD\obj\Debug\net9.0\Google Docs SD.pdb
+C:\Users\2406699\source\repos\Google Docs SD\Google Docs SD\obj\Debug\net9.0\Google Docs SD.genruntimeconfig.cache
+C:\Users\2406699\source\repos\Google Docs SD\Google Docs SD\obj\Debug\net9.0\ref\Google Docs SD.dll

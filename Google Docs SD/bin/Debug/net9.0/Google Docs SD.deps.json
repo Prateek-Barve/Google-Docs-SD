@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Google Docs SD/1.0.0": {
+        "runtime": {
+          "Google Docs SD.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Google Docs SD/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
